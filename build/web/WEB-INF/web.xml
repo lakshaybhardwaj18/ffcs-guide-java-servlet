@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee 
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+
+    <!-- Login Servlet -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>com.ffcs.servlet.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/LoginServlet</url-pattern>
+    </servlet-mapping>
+
+<servlet>
+    <servlet-name>RegisterServlet</servlet-name>
+    <servlet-class>com.ffcs.servlet.RegisterServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>RegisterServlet</servlet-name>
+    <url-pattern>/RegisterServlet</url-pattern>
+</servlet-mapping>
+    <!-- Candidate Servlet -->
+    <servlet>
+        <servlet-name>CandidateServlet</servlet-name>
+        <servlet-class>com.ffcs.servlet.CandidateServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CandidateServlet</servlet-name>
+        <url-pattern>/CandidateServlet</url-pattern>
+    </servlet-mapping>
+    <!-- Admin Servlet -->
+<servlet>
+    <servlet-name>AdminServlet</servlet-name>
+    <servlet-class>com.ffcs.servlet.AdminServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>AdminServlet</servlet-name>
+    <url-pattern>/AdminServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>LogoutServlet</servlet-name>
+    <servlet-class>com.ffcs.servlet.LogoutServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>LogoutServlet</servlet-name>
+    <url-pattern>/LogoutServlet</url-pattern>
+</servlet-mapping>
+
+<!-- User Dashboard Servlet -->
+<servlet>
+    <servlet-name>UserDashboardServlet</servlet-name>
+    <servlet-class>com.ffcs.servlet.UserDashboardServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>UserDashboardServlet</servlet-name>
+    <url-pattern>/UserDashboardServlet</url-pattern>
+</servlet-mapping>
+
+    <!-- Mentor Servlet -->
+    <servlet>
+        <servlet-name>MentorServlet</servlet-name>
+        <servlet-class>com.ffcs.servlet.MentorServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>MentorServlet</servlet-name>
+        <url-pattern>/MentorServlet</url-pattern>
+    </servlet-mapping>
+    <!-- Course Servlet -->
+<servlet>
+    <servlet-name>CourseServlet</servlet-name>
+    <servlet-class>com.ffcs.servlet.CourseServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>CourseServlet</servlet-name>
+    <url-pattern>/CourseServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+        <servlet-name>AddReviewServlet</servlet-name>
+        <servlet-class>com.ffcs.servlet.AddReviewServlet</servlet-class>
+    </servlet>
+<!-- Review Servlet -->
+<servlet>
+    <servlet-name>ReviewServlet</servlet-name>
+    <servlet-class>com.ffcs.servlet.ReviewServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>ReviewServlet</servlet-name>
+    <url-pattern>/ReviewServlet</url-pattern>
+</servlet-mapping>
+<!---AddReview Servlet-->
+<servlet-mapping>
+    <servlet-name>AddReviewServlet</servlet-name>
+    <url-pattern>/AddReviewServlet</url-pattern>
+</servlet-mapping>
+
+    <!-- Session Configuration -->
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+
+    <!-- Welcome Files -->
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>

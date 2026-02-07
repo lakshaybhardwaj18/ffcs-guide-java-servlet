@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome to FFCS Guide</title>
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container { 
+            max-width: 600px; 
+            width: 100%;
+            background: white; 
+            padding: 40px; 
+            border-radius: 8px; 
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1); 
+            text-align: center;
+        }
+        .nav { 
+            margin: 30px 0; 
+        }
+        .nav a { 
+            display: inline-block; 
+            margin: 8px; 
+            padding: 12px 20px;
+            background: #3498db; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 5px;
+            font-size: 14px;
+            min-width: 120px;
+        }
+        .nav a.register { 
+            background:#3498db ; 
+        }
+        
+        .nav a:hover { 
+            background: #2980b9; 
+        }
+        h1 { 
+            color: #2c3e50; 
+            margin-bottom: 10px; 
+        }
+        .subtitle {
+            color: #7f8c8d;
+            margin-bottom: 30px;
+        }
+        .features {
+            margin: 30px 0;
+            text-align: left;
+        }
+        .feature-item {
+            margin: 15px 0;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        .feature-icon {
+            font-size: 18px;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to FFCS Guide</h1>
+        <p class="subtitle">Course Management and Review System</p>
+        
+        <div class="nav">
+            <a href="login.jsp">Login</a>
+            <a href="register.jsp" class="register">Register</a>
+            <a href="login.jsp?action=view_courses">View Courses</a>
+            <a href="login.jsp?action=view_reviews">View Reviews</a>
+        </div>
+        
+        
+        
+        <p><small>You need to be logged in to view courses and reviews</small></p>
+    </div>
+</body>
+</html>
